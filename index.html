@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TD Fabric Store | ศูนย์รวมผ้าพับคุณภาพสูง ราคาโรงงาน</title>
+    <title>TD Fabric Store | ขายส่งผ้าพับคุณภาพ ราคาสำเพ็ง-วัดสน</title>
     <!-- คำอธิบายร้านที่ Google ใช้โชว์ในผลค้นหา -->
     <meta name="description" content="TD Fabric Store ขายส่งผ้าพับ Cotton, TK, TC และผ้าแฟชั่น ราคาสำเพ็ง-วัดสน สอบถามสต็อกทาง LINE @TD3435 หรือโทร 084-211-1226">
 
@@ -28,102 +28,422 @@
       "sameAs": ["https://www.facebook.com/TDFabric"]
     }
     </script>
-    <style>
-        :root {
-            --primary-color: #1a252f;
-            --accent-color: #d35400;
-            --line-color: #00b900;
-            --bg-body: #f4f7f6;
-        }
-        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; background-color: var(--bg-body); color: #333; line-height: 1.6; }
-        header { background: white; padding: 25px 0; text-align: center; border-bottom: 4px solid var(--accent-color); box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .container { max-width: 1100px; margin: auto; padding: 20px; }
-        
-        /* Hero Section */
-        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=1000&q=80'); background-size: cover; background-position: center; color: white; text-align: center; padding: 60px 20px; border-radius: 12px; margin-bottom: 40px; }
-        .hero h1 { font-size: 3rem; margin: 0; }
-        .hero p { font-size: 1.3rem; margin: 15px 0; opacity: 0.9; }
 
-        /* Catalogue Section */
-        .section-title { text-align: center; margin-bottom: 30px; }
-        .section-title h2 { font-size: 2rem; color: var(--primary-color); position: relative; display: inline-block; padding-bottom: 10px; }
-        .section-title h2::after { content: ''; width: 60%; height: 3px; background: var(--accent-color); position: absolute; bottom: 0; left: 20%; }
+    <!-- ฟอนต์จาก Google Fonts: Plus Jakarta Sans (ตัวอังกฤษ/ตัวเลข), Anuphan (หัวข้อภาษาไทย), IBM Plex Sans Thai (เนื้อหาภาษาไทย) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-        .catalogue-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 25px; }
-        .fabric-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.3s; border: 1px solid #eee; }
-        .fabric-card:hover { transform: translateY(-5px); }
-        .fabric-thumb { height: 160px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #888; font-size: 0.9rem; text-align: center; padding: 10px; }
-        .fabric-info { padding: 15px; }
-        .fabric-info h3 { margin: 0 0 5px; font-size: 1.1rem; color: var(--primary-color); }
-        .fabric-info p { margin: 0; font-size: 0.85rem; color: #777; }
-        .tag-price { color: var(--accent-color); font-weight: bold; font-size: 1rem; display: block; margin-top: 8px; }
-.btn-interest { display: block; width: 100%; margin-top: 12px; padding: 8px 10px; background: var(--line-color); color: white; border: none; border-radius: 6px; font-size: 0.9rem; font-weight: bold; cursor: pointer; }
-.btn-interest:hover { opacity: 0.85; }
+    <!-- ไอคอนเล็กบนแท็บเบราว์เซอร์ (วงกลมสีน้ำเงิน ตัวอักษร TD) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232742F5'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ETD%3C/text%3E%3C/svg%3E">
 
-        /* Contact Section */
-        .contact-section { background: white; padding: 40px; border-radius: 12px; margin-top: 50px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; border-left: 8px solid var(--line-color); }
-        .contact-text { flex: 1; min-width: 300px; }
-        .contact-text h2 { color: var(--primary-color); margin-top: 0; }
-        .contact-text p { margin: 10px 0; }
-        .qr-container { flex: 0 0 200px; text-align: center; }
-        .qr-container img { width: 100%; border: 1px solid #ddd; padding: 10px; background: #fff; border-radius: 8px; }
-
-        .btn { display: inline-block; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; transition: 0.3s; margin-top: 15px; }
-        .btn-line { background: var(--line-color); color: white; margin-right: 10px; }
-        .btn-fb { background: #1877f2; color: white; }
-        .btn:hover { opacity: 0.85; transform: scale(1.05); }
-
-        footer { text-align: center; padding: 40px 0; color: #999; font-size: 0.9rem; }
-    </style>
+    <!-- หน้าตาทั้งหมดของเว็บอยู่ในไฟล์ style.css -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <div class="container">
-        <h1 style="margin:0; letter-spacing: 2px;">TD FABRIC STORE</h1>
+<a class="skip-link" href="#main">ข้ามไปที่เนื้อหา</a>
+
+<!-- ===== แถบบนสุด ===== -->
+<div class="topbar">
+    <div class="container topbar-inner">
+        <span>ขายส่งผ้าพับ ราคาสำเพ็ง-วัดสน · สอบถามสต็อกทาง LINE @TD3435</span>
+        <a href="tel:0842111226">โทร 084-211-1226</a>
     </div>
-</header>
-
-<div class="container">
-    <section class="hero">
-        <h1>ขายส่งผ้าพับ คุณภาพพรีเมียม</h1>
-        <p>แหล่งรวมผ้า Cotton, TK, TC และผ้าแฟชั่น ราคาสำเพ็ง-วัดสน</p>
-        <a href="tel:0842111226" class="btn" style="background: white; color: var(--primary-color);">โทรเลย: 084-211-1226</a>
-    </section>
-
-    <div class="section-title">
-        <h2>รายการสินค้าแนะนำ (Mockup)</h2>
-    </div>
-
-    <div class="catalogue-grid">
-        <!-- การ์ดผ้าถูกสร้างโดย js/app.js จากข้อมูลใน js/fabrics.js -->
-    </div>
-
-    <section class="contact-section">
-        <div class="contact-text">
-            <h2>สั่งซื้อและสอบถามสต็อก</h2>
-            <p>สนใจผ้าพับรหัสไหน หรือต้องการดูแคตตาล็อกสีเพิ่มเติม ติดต่อเราได้ทันที</p>
-            <p><strong>เบอร์โทรศัพท์:</strong> 084-211-1226</p>
-            <p><strong>Facebook:</strong> <a href="https://www.facebook.com/TDFabric" target="_blank">TDFabric Store</a></p>
-            <p><strong>สถานที่ตั้ง:</strong> <a href="https://share.google/DbIPSJVS5MPxnn8ei" target="_blank">เปิด Google Maps</a></p>
-            
-            <div style="margin-top: 20px;">
-                <a href="https://line.me/R/ti/p/@TD3435" class="btn btn-line" target="_blank">แชทผ่าน LINE</a>
-                <a href="https://www.facebook.com/TDFabric" class="btn btn-fb" target="_blank">ดู Catalogue</a>
-            </div>
-        </div>
-        <div class="qr-container">
-            <p style="margin-bottom: 10px; font-weight: bold; color: var(--line-color);">Scan QR เพื่อสั่งซื้อ</p>
-            <!-- เรียกใช้รูปจากโฟลเดอร์ images -->
-            <img src="images/line-qr.png" alt="Line QR Code">
-        </div>
-    </section>
 </div>
 
-<footer>
-    <p>&copy; 2026 TD Fabric Store. All Rights Reserved.<br>จำหน่ายผ้าพับขายส่ง คุณภาพดี ราคาจริงใจ</p>
+<!-- ===== เมนูด้านบน (ติดอยู่ด้านบนตอนเลื่อน) ===== -->
+<header class="site-header">
+    <nav class="container nav" aria-label="เมนูหลัก">
+        <a class="logo" href="#top">
+            <span class="logo-mark" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="7" cy="12" rx="3" ry="7"></ellipse><path d="M7 5h10a3 7 0 0 1 0 14H7"></path><path d="M11 5v14"></path><path d="M15 5v14"></path></svg>
+            </span>
+            <span class="logo-text">
+                <strong>TD Fabric Store</strong>
+                <small>ขายส่งผ้าพับ</small>
+            </span>
+        </a>
+        <div class="nav-links">
+            <a href="#why">ทำไมต้อง TD</a>
+            <a href="#collections">คอลเลกชัน</a>
+            <a href="#fabrics">เลือกผ้า</a>
+            <a href="#process">วิธีสั่งผ้า</a>
+            <a href="#contact">ติดต่อ</a>
+        </div>
+        <a class="btn btn-line btn-small" href="https://line.me/R/ti/p/@TD3435" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5c0 4.14-4.03 7.5-9 7.5-.9 0-1.77-.11-2.6-.32L5 20l1.1-3.3C4.2 15.3 3 13.5 3 11.5 3 7.36 7.03 4 12 4s9 3.36 9 7.5z"></path></svg>
+            แอด LINE @TD3435
+        </a>
+    </nav>
+</header>
+
+<main id="main">
+
+<!-- ===== ส่วนเปิดหน้า (Hero) ===== -->
+<section class="hero" id="top">
+    <div class="container hero-inner">
+        <div class="hero-text">
+            <span class="eyebrow">ขายส่งผ้าพับ · Cotton · TK · TC · ผ้าแฟชั่น</span>
+            <h1>ทุกคอลเลกชันดี ๆ<br><span class="accent">เริ่มจากผ้าที่ใช่</span></h1>
+            <p class="lead">TD Fabric Store ขายส่งผ้าพับคุณภาพในราคาสำเพ็ง-วัดสน ช่วยร้านตัดเย็บ แบรนด์เสื้อผ้า และโรงงานเลือกผ้าให้ตรงกับงาน สอบถาม<span class="nw">สต็อก</span>และราคาได้ทันทีทาง LINE</p>
+            <div class="btn-row">
+                <!-- data-line-message = ข้อความที่จะพิมพ์ไว้ให้ลูกค้าใน LINE (js/app.js จะสร้างลิงก์ให้) -->
+                <a class="btn btn-line btn-large" href="https://line.me/R/ti/p/@TD3435" data-line-message="สวัสดีครับ สนใจสอบถามเรื่องผ้า (จากเว็บไซต์)" target="_blank" rel="noopener">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5c0 4.14-4.03 7.5-9 7.5-.9 0-1.77-.11-2.6-.32L5 20l1.1-3.3C4.2 15.3 3 13.5 3 11.5 3 7.36 7.03 4 12 4s9 3.36 9 7.5z"></path></svg>
+                    ทักไลน์ สอบถามผ้า
+                </a>
+                <a class="btn btn-outline btn-large" href="#fabrics">
+                    ดูผ้าของเรา
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+                </a>
+            </div>
+            <ul class="hero-facts">
+                <li><strong>ขายยกพับ</strong><span>ราคาส่งสำหรับร้านค้าและโรงงาน</span></li>
+                <li><strong><span data-fabric-count>10</span> ชนิด</strong><span>ผ้าแนะนำพร้อมสเปก</span></li>
+                <li><strong>@TD3435</strong><span>ส่งรูปผ้า ถามสต็อกทาง LINE</span></li>
+            </ul>
+        </div>
+
+        <!-- ภาพผ้าแขวน 3 ผืน (วาดด้วย SVG แทนรูปถ่าย ถ้ามีรูปจริงเปลี่ยนเป็น <img> ได้) -->
+        <div class="hero-visual">
+            <svg class="hero-drape" viewBox="0 0 600 660" preserveAspectRatio="xMidYMid slice" role="img" aria-label="ผ้าพับสามผืนแขวนเรียงกันบนราวไม้ สีกรมท่า สีลินิน และสีอิฐ">
+                <defs>
+                    <filter id="hGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+                        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"></feTurbulence>
+                        <feColorMatrix in="n" type="saturate" values="0" result="m"></feColorMatrix>
+                        <feComponentTransfer in="m" result="s"><feFuncR type="linear" slope="0.28" intercept="0.8"></feFuncR><feFuncG type="linear" slope="0.28" intercept="0.8"></feFuncG><feFuncB type="linear" slope="0.28" intercept="0.8"></feFuncB><feFuncA type="linear" slope="0" intercept="1"></feFuncA></feComponentTransfer>
+                        <feBlend in="SourceGraphic" in2="s" mode="multiply" result="b"></feBlend>
+                        <feComposite in="b" in2="SourceGraphic" operator="in"></feComposite>
+                    </filter>
+                    <filter id="hShadow" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="-10" dy="14" stdDeviation="12" flood-color="#1A1C24" flood-opacity="0.28"></feDropShadow></filter>
+                    <linearGradient id="hNavy" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#18204A"></stop><stop offset=".08" stop-color="#2B3874"></stop><stop offset=".17" stop-color="#1A2350"></stop><stop offset=".27" stop-color="#34437F"></stop><stop offset=".38" stop-color="#19224C"></stop><stop offset=".5" stop-color="#2F3D78"></stop><stop offset=".61" stop-color="#172049"></stop><stop offset=".72" stop-color="#2B3872"></stop><stop offset=".83" stop-color="#1A234E"></stop><stop offset=".93" stop-color="#2E3B76"></stop><stop offset="1" stop-color="#1A2350"></stop></linearGradient>
+                    <linearGradient id="hLinen" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C6B591"></stop><stop offset=".09" stop-color="#E6DBC4"></stop><stop offset=".19" stop-color="#C4B391"></stop><stop offset=".3" stop-color="#E8DEC8"></stop><stop offset=".41" stop-color="#C8B794"></stop><stop offset=".52" stop-color="#E3D7BD"></stop><stop offset=".63" stop-color="#C2B08D"></stop><stop offset=".74" stop-color="#E5DAC2"></stop><stop offset=".85" stop-color="#C9B996"></stop><stop offset=".94" stop-color="#DED1B5"></stop><stop offset="1" stop-color="#C6B591"></stop></linearGradient>
+                    <linearGradient id="hRust" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8A381F"></stop><stop offset=".09" stop-color="#B5583A"></stop><stop offset=".19" stop-color="#873520"></stop><stop offset=".3" stop-color="#BC6343"></stop><stop offset=".41" stop-color="#8A381F"></stop><stop offset=".52" stop-color="#B05437"></stop><stop offset=".63" stop-color="#84331E"></stop><stop offset=".74" stop-color="#B65B3C"></stop><stop offset=".85" stop-color="#8C3A21"></stop><stop offset=".94" stop-color="#AE5234"></stop><stop offset="1" stop-color="#8A381F"></stop></linearGradient>
+                    <linearGradient id="hShade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".14"></stop><stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity=".28"></stop></linearGradient>
+                    <linearGradient id="hWood" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#B98A5E"></stop><stop offset=".5" stop-color="#8A5F3B"></stop><stop offset="1" stop-color="#5E3F25"></stop></linearGradient>
+                    <pattern id="hTwill" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="6" fill="#FFFFFF" fill-opacity=".07"></rect></pattern>
+                    <pattern id="hWeave" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#5A4528" fill-opacity=".08"></rect><rect width="1" height="4" fill="#FFFFFF" fill-opacity=".14"></rect></pattern>
+                    <pattern id="hCheck" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="14" height="28" fill="#FFFFFF" fill-opacity=".07"></rect><rect width="28" height="14" fill="#000000" fill-opacity=".06"></rect></pattern>
+                    <radialGradient id="hFloor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1A1C24" stop-opacity=".25"></stop><stop offset="1" stop-color="#1A1C24" stop-opacity="0"></stop></radialGradient>
+                </defs>
+                <ellipse cx="300" cy="640" rx="290" ry="26" fill="url(#hFloor)"></ellipse>
+                <rect x="18" y="48" width="564" height="16" rx="8" fill="url(#hWood)"></rect>
+                <circle cx="20" cy="56" r="13" fill="#6E4A2C"></circle>
+                <circle cx="580" cy="56" r="13" fill="#6E4A2C"></circle>
+                <g filter="url(#hShadow)">
+                    <path d="M52 60 H252 V600 C240 612 226 604 212 616 C198 628 182 606 166 620 C150 632 132 610 116 624 C100 636 82 612 66 626 L52 620 Z" fill="url(#hNavy)" filter="url(#hGrain)"></path>
+                    <path d="M52 60 H252 V600 C240 612 226 604 212 616 C198 628 182 606 166 620 C150 632 132 610 116 624 C100 636 82 612 66 626 L52 620 Z" fill="url(#hTwill)"></path>
+                    <path d="M52 60 H252 V600 C240 612 226 604 212 616 C198 628 182 606 166 620 C150 632 132 610 116 624 C100 636 82 612 66 626 L52 620 Z" fill="url(#hShade)"></path>
+                </g>
+                <g filter="url(#hShadow)">
+                    <path d="M352 60 H562 V596 C548 608 532 598 516 612 C500 624 482 602 466 616 C450 628 432 606 416 620 C400 632 380 610 366 622 L352 616 Z" fill="url(#hRust)" filter="url(#hGrain)"></path>
+                    <path d="M352 60 H562 V596 C548 608 532 598 516 612 C500 624 482 602 466 616 C450 628 432 606 416 620 C400 632 380 610 366 622 L352 616 Z" fill="url(#hCheck)"></path>
+                    <path d="M352 60 H562 V596 C548 608 532 598 516 612 C500 624 482 602 466 616 C450 628 432 606 416 620 C400 632 380 610 366 622 L352 616 Z" fill="url(#hShade)"></path>
+                </g>
+                <g filter="url(#hShadow)">
+                    <path d="M212 60 H402 V618 C388 630 372 616 356 632 C340 646 322 622 306 638 C290 650 270 626 254 642 C238 654 224 632 212 644 Z" fill="url(#hLinen)" filter="url(#hGrain)"></path>
+                    <path d="M212 60 H402 V618 C388 630 372 616 356 632 C340 646 322 622 306 638 C290 650 270 626 254 642 C238 654 224 632 212 644 Z" fill="url(#hWeave)"></path>
+                    <path d="M212 60 H402 V618 C388 630 372 616 356 632 C340 646 322 622 306 638 C290 650 270 626 254 642 C238 654 224 632 212 644 Z" fill="url(#hShade)"></path>
+                </g>
+                <rect x="18" y="48" width="564" height="8" rx="4" fill="#FFFFFF" fill-opacity=".18"></rect>
+            </svg>
+            <span class="hero-chip">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4z"></path><path d="M3 7v10l9 4 9-4V7"></path><path d="M12 11v10"></path></svg>
+                ขายส่งยกพับ
+            </span>
+            <div class="hero-card">
+                <span class="hero-card-label">ผ้าแนะนำ</span>
+                <span class="hero-card-title">ผ้าโพลีลายลินิน</span>
+                <span class="hero-card-row">
+                    <span class="dot swatch-linen"></span>
+                    <span class="dot swatch-oxford"></span>
+                    <span class="dot swatch-velvet"></span>
+                    <span class="dot swatch-twill"></span>
+                    <span class="hero-card-note">มินิมอล ไม่ยับง่าย</span>
+                </span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== แถบกลุ่มลูกค้า ===== -->
+<section class="audience" aria-label="ผ้าของเราเหมาะกับใคร">
+    <div class="container audience-inner">
+        <span class="audience-title">เหมาะกับ</span>
+        <span>ร้านตัดเย็บ</span><span class="audience-dot" aria-hidden="true"></span>
+        <span>แบรนด์เสื้อผ้าออนไลน์</span><span class="audience-dot" aria-hidden="true"></span>
+        <span>โรงงานการ์เมนต์</span><span class="audience-dot" aria-hidden="true"></span>
+        <span>ร้านยูนิฟอร์ม</span><span class="audience-dot" aria-hidden="true"></span>
+        <span>ดีไซเนอร์</span>
+    </div>
+</section>
+
+<!-- ===== ทำไมต้อง TD ===== -->
+<section class="section" id="why">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">ทำไมต้อง TD Fabric Store</span>
+            <h2>เราไม่ได้ขายแค่ผ้า<br>แต่ช่วยให้งานของคุณออกมาดี</h2>
+        </div>
+        <div class="why-grid">
+            <ol class="pillars">
+                <li class="pillar">
+                    <span class="pillar-no">01</span>
+                    <div>
+                        <h3>เลือกผ้าให้ตรงงาน</h3>
+                        <p>บอกเราว่าจะตัดอะไร พนักงานช่วยแนะนำเนื้อผ้า น้ำหนัก และสีที่เหมาะกับงานและงบของคุณ</p>
+                    </div>
+                </li>
+                <li class="pillar">
+                    <span class="pillar-no">02</span>
+                    <div>
+                        <h3>ราคาส่งยกพับ</h3>
+                        <p>ผ้า Cotton, TK, TC และผ้าแฟชั่น ในราคาสำเพ็ง-วัดสน สำหรับร้านค้า แบรนด์ และโรงงาน</p>
+                    </div>
+                </li>
+                <li class="pillar">
+                    <span class="pillar-no">03</span>
+                    <div>
+                        <h3>ถามง่ายทาง LINE</h3>
+                        <p>ส่งรูปผ้าที่อยากได้ หรือถามสต็อกและราคาผ่าน LINE @TD3435 ได้ในแชตเดียว</p>
+                    </div>
+                </li>
+            </ol>
+            <!-- ภาพชั้นวางม้วนผ้า (วาดด้วย CSS) -->
+            <div class="roll-wall" role="img" aria-label="ชั้นวางที่มีม้วนผ้าหลากสีเรียงเต็มช่อง">
+                <span class="roll r-navy"></span><span class="roll r-linen"></span><span class="roll r-rust"></span><span class="roll r-sage"></span>
+                <span class="roll r-cream"></span><span class="roll r-wine"></span><span class="roll r-sky"></span><span class="roll r-black"></span>
+                <span class="roll r-mustard"></span><span class="roll r-teal"></span><span class="roll r-blush"></span><span class="roll r-denim"></span>
+                <span class="roll r-forest"></span><span class="roll r-white"></span><span class="roll r-coral"></span><span class="roll r-grey"></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== คอลเลกชัน ===== -->
+<section class="section section-soft" id="collections">
+    <div class="container">
+        <div class="section-head section-head-row">
+            <div>
+                <span class="eyebrow">คอลเลกชันผ้า</span>
+                <h2>เลือกผ้าง่ายขึ้น<br>จัดเป็นชุดตามสไตล์งาน</h2>
+                <p class="section-lead">แต่ละชุดรวมผ้าที่ใช้กับงานแบบเดียวกัน ช่วยให้คุณวางแผนสินค้าได้เร็วขึ้น</p>
+            </div>
+            <a class="text-link" href="#fabrics">ดูผ้าทั้งหมด</a>
+        </div>
+
+        <div class="collection-grid">
+            <!-- คอลเลกชัน 1 -->
+            <article class="collection-card">
+                <div class="collection-visual visual-stack" role="img" aria-label="ผ้านุ่มพับซ้อนกันสี่ผืน สีขาว เทา ชมพูอ่อน และเขียว">
+                    <span class="fold swatch-cotton"></span>
+                    <span class="fold swatch-gauze"></span>
+                    <span class="fold swatch-rib"></span>
+                    <span class="fold swatch-jersey"></span>
+                    <span class="hang-tag"><span class="hang-string"></span><span class="hang-label">TD-SP44-09 · ยืด 4 ทาง</span></span>
+                </div>
+                <div class="collection-body">
+                    <span class="collection-no">COLLECTION 01</span>
+                    <h3>Everyday Comfort</h3>
+                    <p>ผ้านุ่ม ใส่สบาย สำหรับเสื้อยืด ชุดลำลอง และชุดเด็ก</p>
+                    <div class="chips"><span>คอตตอนพรีเมียม</span><span>ผ้าสแปนเด็กซ์</span><span>ผ้าสาลู 2 ชั้น</span></div>
+                    <a class="text-link arrow-link" href="#fabrics" data-collection="comfort">ดูผ้าในคอลเลกชันนี้</a>
+                </div>
+            </article>
+
+            <!-- คอลเลกชัน 2 -->
+            <article class="collection-card">
+                <div class="collection-visual visual-rolls" role="img" aria-label="ม้วนผ้าห้าม้วนวางซ้อนกัน สียีนส์ กรมท่า แคนวาส และฟ้าอ็อกฟอร์ด">
+                    <div class="roll-pile">
+                        <span class="roll r-sky"></span><span class="roll r-cream"></span>
+                    </div>
+                    <div class="roll-pile">
+                        <span class="roll r-denim"></span><span class="roll r-canvas"></span><span class="roll r-navy"></span>
+                    </div>
+                    <span class="visual-label">ทนทาน · เนื้อแน่น · ใช้งานหนัก</span>
+                </div>
+                <div class="collection-body">
+                    <span class="collection-no">COLLECTION 02</span>
+                    <h3>Workwear &amp; Uniform</h3>
+                    <p>ผ้าเนื้อแน่น ทนทาน สำหรับเสื้อเชิ้ต ยูนิฟอร์ม กางเกง และกระเป๋า</p>
+                    <div class="chips"><span>ผ้าทีซีลายสอง</span><span>ผ้าอ็อกฟอร์ด</span><span>ผ้าแคนวาส</span><span>ผ้ายีนส์</span></div>
+                    <a class="text-link arrow-link" href="#fabrics" data-collection="workwear">ดูผ้าในคอลเลกชันนี้</a>
+                </div>
+            </article>
+
+            <!-- คอลเลกชัน 3 -->
+            <article class="collection-card">
+                <div class="collection-visual visual-drape">
+                    <svg viewBox="0 0 400 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="ผ้าลายลินินสีเบจแขวนอยู่หลังผ้ากำมะหยี่สีไวน์">
+                        <defs>
+                            <filter id="dGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+                                <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="11" result="n"></feTurbulence>
+                                <feColorMatrix in="n" type="saturate" values="0" result="m"></feColorMatrix>
+                                <feComponentTransfer in="m" result="s"><feFuncR type="linear" slope="0.28" intercept="0.8"></feFuncR><feFuncG type="linear" slope="0.28" intercept="0.8"></feFuncG><feFuncB type="linear" slope="0.28" intercept="0.8"></feFuncB><feFuncA type="linear" slope="0" intercept="1"></feFuncA></feComponentTransfer>
+                                <feBlend in="SourceGraphic" in2="s" mode="multiply" result="b"></feBlend>
+                                <feComposite in="b" in2="SourceGraphic" operator="in"></feComposite>
+                            </filter>
+                            <linearGradient id="dLinen" x1="0" x2="1"><stop offset="0" stop-color="#C6B591"></stop><stop offset=".12" stop-color="#E6DBC4"></stop><stop offset=".25" stop-color="#C4B391"></stop><stop offset=".38" stop-color="#E8DEC8"></stop><stop offset=".52" stop-color="#C8B794"></stop><stop offset=".66" stop-color="#E3D7BD"></stop><stop offset=".8" stop-color="#C2B08D"></stop><stop offset=".92" stop-color="#E5DAC2"></stop><stop offset="1" stop-color="#C6B591"></stop></linearGradient>
+                            <linearGradient id="dVelvet" x1="0" x2="1"><stop offset="0" stop-color="#3E1226"></stop><stop offset=".14" stop-color="#7A2A4A"></stop><stop offset=".28" stop-color="#43142A"></stop><stop offset=".44" stop-color="#8C3558"></stop><stop offset=".6" stop-color="#46152C"></stop><stop offset=".76" stop-color="#7E2D4D"></stop><stop offset=".9" stop-color="#3F1327"></stop><stop offset="1" stop-color="#6E2442"></stop></linearGradient>
+                            <linearGradient id="dShade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"></stop><stop offset=".5" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="1" stop-color="#000000" stop-opacity=".22"></stop></linearGradient>
+                            <linearGradient id="dWood" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9A27A"></stop><stop offset="1" stop-color="#7A5434"></stop></linearGradient>
+                            <filter id="dShadow" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="-8" dy="12" stdDeviation="10" flood-color="#1A1C24" flood-opacity="0.25"></feDropShadow></filter>
+                        </defs>
+                        <rect x="30" y="34" width="340" height="10" rx="5" fill="url(#dWood)"></rect>
+                        <g filter="url(#dShadow)">
+                            <path d="M70 40 H250 V320 C236 332 222 318 206 334 C190 346 172 322 156 338 C140 350 120 326 104 342 C90 352 80 336 70 344 Z" fill="url(#dLinen)" filter="url(#dGrain)"></path>
+                            <path d="M70 40 H250 V320 C236 332 222 318 206 334 C190 346 172 322 156 338 C140 350 120 326 104 342 C90 352 80 336 70 344 Z" fill="url(#dShade)"></path>
+                        </g>
+                        <g filter="url(#dShadow)">
+                            <path d="M190 40 H350 V340 C338 352 324 336 308 352 C292 364 274 340 258 356 C242 368 222 344 206 358 C198 364 194 356 190 360 Z" fill="url(#dVelvet)" filter="url(#dGrain)"></path>
+                            <path d="M190 40 H350 V340 C338 352 324 336 308 352 C292 364 274 340 258 356 C242 368 222 344 206 358 C198 364 194 356 190 360 Z" fill="url(#dShade)"></path>
+                        </g>
+                    </svg>
+                    <span class="visual-label visual-label-light">พลิ้ว · มีเงา · ดูแพง</span>
+                </div>
+                <div class="collection-body">
+                    <span class="collection-no">COLLECTION 03</span>
+                    <h3>Fashion &amp; Evening</h3>
+                    <p>ผ้าพลิ้วและผ้ามีเงา สำหรับเดรส ชุดออกงาน และงานแฟชั่น</p>
+                    <div class="chips"><span>ผ้าโพลีลายลินิน</span><span>ผ้าซาตินเงาพิเศษ</span><span>ผ้ากำมะหยี่ยืด</span></div>
+                    <a class="text-link arrow-link" href="#fabrics" data-collection="fashion">ดูผ้าในคอลเลกชันนี้</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ผ้าของเรา (การ์ดสร้างจาก js/fabrics.js) ===== -->
+<section class="section" id="fabrics">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">เลือกผ้าตามงาน</span>
+            <h2>บอกเราว่าจะตัดอะไร<br>แล้วเลือกผ้าที่ใช่</h2>
+            <p class="section-lead">แตะงานที่คุณจะผลิตเพื่อกรองผ้า แล้วกด “สนใจผ้านี้” เพื่อทักไลน์พร้อมรหัสผ้าได้ทันที</p>
+        </div>
+
+        <!-- ปุ่มกรอง: data-filter ต้องตรงกับค่า group ใน fabrics.js -->
+        <div class="filters" role="group" aria-label="กรองผ้าตามงาน">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">ทั้งหมด</button>
+            <button class="filter-btn" type="button" data-filter="comfort" aria-pressed="false">เสื้อยืดและชุดลำลอง</button>
+            <button class="filter-btn" type="button" data-filter="workwear" aria-pressed="false">เชิ้ต ยูนิฟอร์ม กระเป๋า</button>
+            <button class="filter-btn" type="button" data-filter="fashion" aria-pressed="false">เดรสและแฟชั่น</button>
+        </div>
+        <p class="fabric-count" aria-live="polite"></p>
+
+        <div class="fabric-grid">
+            <!-- การ์ดผ้าถูกสร้างโดย js/app.js จากข้อมูลใน js/fabrics.js -->
+        </div>
+
+        <div class="help-bar">
+            <span class="help-text">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><circle cx="9" cy="11" r="2"></circle><path d="M21 16l-5-5-8 8"></path></svg>
+                <span><strong>ไม่เจอผ้าที่ต้องการ?</strong> ถ่ายรูปผ้าหรือเสื้อตัวอย่างส่งมาทาง LINE เราช่วยหาให้</span>
+            </span>
+            <a class="btn btn-outline" href="https://line.me/R/ti/p/@TD3435" data-line-message="สวัสดีครับ อยากหาผ้าแบบนี้ จะส่งรูปให้ดูครับ (จากเว็บไซต์)" target="_blank" rel="noopener">ส่งรูปให้ร้านช่วยหา</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== วิธีสั่งผ้า ===== -->
+<section class="section section-dark" id="process">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow eyebrow-light">วิธีสั่งผ้า</span>
+            <h2>สั่งผ้ากับเรา ง่ายแค่ 3 ขั้น</h2>
+        </div>
+        <ol class="steps">
+            <li class="step">
+                <span class="step-no">1</span>
+                <h3>ทักแชต LINE</h3>
+                <p>บอกงานที่จะตัด จำนวนโดยประมาณ หรือส่งรูปผ้าที่อยากได้มาได้เลย</p>
+            </li>
+            <li class="step">
+                <span class="step-no">2</span>
+                <h3>รับราคาและเช็กสต็อก</h3>
+                <p>พนักงานแจ้งราคาส่งและสต็อกของผ้าที่คุณสนใจ</p>
+            </li>
+            <li class="step">
+                <span class="step-no">3</span>
+                <h3>ชำระกับพนักงาน แล้วรับผ้า</h3>
+                <p>ตกลงวิธีรับผ้ากับพนักงาน จะมารับเองหรือให้จัดส่งก็ได้</p>
+            </li>
+        </ol>
+        <div class="steps-footer">
+            <p class="safety-note">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+                เว็บไซต์นี้ไม่มีการชำระเงินออนไลน์ การสั่งซื้อและชำระเงินทำกับพนักงานของร้านทาง LINE @TD3435 หรือโทร 084-211-1226 เท่านั้น
+            </p>
+            <a class="btn btn-line btn-large" href="https://line.me/R/ti/p/@TD3435" data-line-message="สวัสดีครับ สนใจสั่งผ้า (จากเว็บไซต์)" target="_blank" rel="noopener">เริ่มแชตกับร้าน</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ติดต่อ / สั่งซื้อ ===== -->
+<section class="section section-soft" id="contact">
+    <div class="container">
+        <div class="contact-card">
+            <span class="roll r-rust contact-roll-1" aria-hidden="true"></span>
+            <span class="roll r-linen contact-roll-2" aria-hidden="true"></span>
+            <div class="contact-text">
+                <span class="eyebrow eyebrow-light">ติดต่อและสั่งซื้อ</span>
+                <h2>พร้อมเริ่มคอลเลกชันถัดไปของคุณหรือยัง?</h2>
+                <p>สนใจผ้าพับรหัสไหน หรือต้องการดู<span class="nw">แคตตาล็อก</span>สีเพิ่มเติม ติดต่อเราได้ทันที</p>
+                <ul class="contact-list">
+                    <li><span>โทรศัพท์</span><a href="tel:0842111226">084-211-1226</a></li>
+                    <li><span>Facebook</span><a href="https://www.facebook.com/TDFabric" target="_blank" rel="noopener">TDFabric Store</a></li>
+                    <li><span>ที่ตั้งร้าน</span><a href="https://share.google/DbIPSJVS5MPxnn8ei" target="_blank" rel="noopener">เปิด Google Maps</a></li>
+                </ul>
+                <div class="btn-row">
+                    <a class="btn btn-line btn-large" href="https://line.me/R/ti/p/@TD3435" target="_blank" rel="noopener">แชทผ่าน LINE</a>
+                    <a class="btn btn-ghost btn-large" href="https://www.facebook.com/TDFabric" target="_blank" rel="noopener">ดู Catalogue บน Facebook</a>
+                </div>
+            </div>
+            <div class="qr-card">
+                <img src="images/line-qr.png" alt="QR Code สำหรับเพิ่มเพื่อน LINE @TD3435" width="160" height="160">
+                <span class="qr-small">สแกนเพื่อเพิ่มเพื่อน</span>
+                <strong>@TD3435</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ===== ท้ายเว็บ ===== -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-brand">
+            <strong>TD Fabric Store</strong>
+            <p>จำหน่ายผ้าพับขายส่ง คุณภาพดี ราคาจริงใจ</p>
+        </div>
+        <div class="footer-col">
+            <strong>เมนู</strong>
+            <a href="#collections">คอลเลกชันผ้า</a>
+            <a href="#fabrics">เลือกผ้าตามงาน</a>
+            <a href="#process">วิธีสั่งผ้า</a>
+        </div>
+        <div class="footer-col">
+            <strong>ติดต่อ</strong>
+            <a href="https://line.me/R/ti/p/@TD3435" target="_blank" rel="noopener">LINE: @TD3435</a>
+            <a href="https://www.facebook.com/TDFabric" target="_blank" rel="noopener">Facebook: TDFabric</a>
+            <a href="tel:0842111226">โทร 084-211-1226</a>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <span>&copy; <span id="year">2026</span> TD Fabric Store. All Rights Reserved.</span>
+        <span>ร้านไม่เคยขอให้โอนเงินผ่านช่องทางอื่นนอกจากพนักงานของร้าน</span>
+    </div>
 </footer>
 
+<!-- ปุ่ม LINE ลอยมุมขวาล่าง -->
+<a class="btn btn-line floating-line" href="https://line.me/R/ti/p/@TD3435" data-line-message="สวัสดีครับ สนใจสอบถามเรื่องผ้า (จากเว็บไซต์)" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5c0 4.14-4.03 7.5-9 7.5-.9 0-1.77-.11-2.6-.32L5 20l1.1-3.3C4.2 15.3 3 13.5 3 11.5 3 7.36 7.03 4 12 4s9 3.36 9 7.5z"></path></svg>
+    คุยกับร้าน
+</a>
+
+<!-- ข้อมูลผ้าต้องโหลดก่อน app.js เสมอ -->
 <script src="js/fabrics.js"></script>
 <script src="js/app.js"></script>
 </body>
